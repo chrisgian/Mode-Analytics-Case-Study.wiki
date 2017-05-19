@@ -20,3 +20,6 @@
 
 4. What, if anything, should the company do in response?
 - Since sign-ups look to be stable from july to august, perhaps the firm should focus on more engagement emails. There have a been a massive reduction in those types of emails to be sent. This means that the communications team should shift focus from sign-ups to re-engagement emails, specifically in the area of sending emails, liking emails, and visiting the homepage. 
+
+Link to Queries and Charts:
+https://modeanalytics.com/editor/christophergian/reports/035d9717f20d
