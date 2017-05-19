@@ -18,4 +18,4 @@
 - In addition, re-engagement emails for many countries have been drastically lower in the most recent year. The US has a drop of over 50% in re-engagement emails compared to last year. 
 
 4. What, if anything, should the company do in response?
-- Re-engagement customers with a mail campaign.
+- Since sign-ups look to be stable from july to august, perhaps the firm should focus on more engagement emails. There have a been a massive reduction in those types of emails to be sent. This means that the communications team should shift focus from sign-ups to re-engagement emails, specifically in the area of sending emails, liking emails, and visiting the homepage. 
